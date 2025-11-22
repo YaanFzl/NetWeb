@@ -39,7 +39,7 @@ const Layout = ({ children }) => {
                         <div className="w-10 h-10 bg-gradient-to-br from-[#C0A062] to-[#EAB308] rounded-full flex items-center justify-center shadow-lg shadow-yellow-900/20">
                             <i className="ri-base-station-line text-black text-lg"></i>
                         </div>
-                        <span className="font-serif tracking-wide text-gray-100">PT-SJN</span>
+                        <span className="font-serif tracking-wide text-gray-100">.NET</span>
                     </Link>
 
                     <div className="hidden lg:flex items-center space-x-2">
@@ -48,8 +48,8 @@ const Layout = ({ children }) => {
                                 key={item.name}
                                 to={item.path}
                                 className={`px-5 py-2 rounded-full text-sm font-medium transition-all duration-300 ${isActive(item.path)
-                                        ? 'bg-white/10 text-[#C0A062] shadow-inner'
-                                        : 'text-gray-400 hover:text-white hover:bg-white/5'
+                                    ? 'bg-white/10 text-[#C0A062] shadow-inner'
+                                    : 'text-gray-400 hover:text-white hover:bg-white/5'
                                     }`}
                             >
                                 {item.name}
@@ -103,7 +103,7 @@ const Layout = ({ children }) => {
                                 <div className="w-8 h-8 bg-gradient-to-br from-[#C0A062] to-[#EAB308] rounded-full flex items-center justify-center">
                                     <i className="ri-base-station-line text-black text-sm"></i>
                                 </div>
-                                <span className="font-serif">PT-SJN</span>
+                                <span className="font-serif">.NET</span>
                             </Link>
                             <p className="text-gray-500 text-sm leading-relaxed">
                                 Architecting the invisible infrastructure of the future.
@@ -147,7 +147,7 @@ const Layout = ({ children }) => {
                                 </li>
                                 <li className="flex items-center gap-3">
                                     <i className="ri-mail-line text-[#C0A062]"></i>
-                                    <a href="mailto:info@pt-sjn.com" className="hover:text-[#C0A062]">info@pt-sjn.com</a>
+                                    <a href="mailto:info@dotnet.com" className="hover:text-[#C0A062]">info@dotnet.com</a>
                                 </li>
                                 <li className="flex items-center gap-3">
                                     <i className="ri-phone-line text-[#C0A062]"></i>
@@ -158,7 +158,7 @@ const Layout = ({ children }) => {
                     </div>
 
                     <div className="border-t border-white/5 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-gray-600">
-                        <p>© 2025 PT. Solusi Jaringan Nirkabel. All rights reserved.</p>
+                        <p>© 2025 .NET Solutions. All rights reserved.</p>
                         <div className="flex gap-6">
                             <a href="#" className="hover:text-[#C0A062]">Privacy Policy</a>
                             <a href="#" className="hover:text-[#C0A062]">Terms of Service</a>

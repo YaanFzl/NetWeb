@@ -109,8 +109,8 @@ const Partners = () => {
                             >
                                 {/* Tier Badge */}
                                 <div className={`absolute top-4 right-4 px-3 py-1 rounded-full text-xs font-bold uppercase ${partner.tier === 'platinum' ? 'bg-[#C0A062]/20 text-[#C0A062]' :
-                                        partner.tier === 'gold' ? 'bg-yellow-500/20 text-yellow-500' :
-                                            'bg-gray-500/20 text-gray-400'
+                                    partner.tier === 'gold' ? 'bg-yellow-500/20 text-yellow-500' :
+                                        'bg-gray-500/20 text-gray-400'
                                     }`}>
                                     {partner.tier}
                                 </div>
@@ -173,14 +173,14 @@ const Partners = () => {
                         <div className="relative z-10">
                             <h2 className="text-4xl md:text-5xl font-bold mb-6 font-serif">Become a Partner</h2>
                             <p className="text-xl text-gray-300 mb-10 max-w-2xl mx-auto">
-                                Interested in partnering with PT-SJN? Let's explore how we can grow together.
+                                Interested in partnering with .NET? Let's explore how we can grow together.
                             </p>
                             <div className="flex flex-wrap gap-6 justify-center">
                                 <Link to="/contact" className="px-8 py-4 bg-[#C0A062] text-black font-bold rounded-full hover:bg-[#D4AF37] transition-all hover:scale-105 shadow-[0_0_30px_rgba(192,160,98,0.3)]">
                                     Contact Partnership Team
                                 </Link>
                                 <Link to="/about" className="px-8 py-4 bg-white/5 border border-white/10 text-white font-semibold rounded-full hover:bg-white/10 transition-all backdrop-blur-sm">
-                                    Learn About PT-SJN
+                                    Learn About .NET
                                 </Link>
                             </div>
                         </div>

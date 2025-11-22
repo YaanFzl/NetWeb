@@ -15,7 +15,7 @@ const Home = () => {
                             <span className="inline-block py-1 px-3 rounded-full bg-[#C0A062]/10 border border-[#C0A062]/30 text-[#C0A062] text-sm font-bold tracking-widest uppercase mb-6 backdrop-blur-md">
                                 Premium Connectivity
                             </span>
-                            <h1 className="text-6xl md:text-8xl font-extrabold leading-tight mb-8 tracking-tighter font-serif">
+                            <h1 className="text-6xl md:text-8xl font-extrabold leading-tight mb-8 tracking-wide font-serif">
                                 CONNECTING <br />
                                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#C0A062] to-[#FDE047]">THE WORLD</span>
                             </h1>
@@ -64,7 +64,7 @@ const Home = () => {
                         <div className="relative">
                             <div className="glass-card p-8 md:p-12 rotate-3 hover:rotate-0 transition-transform duration-500 border border-white/10">
                                 <div className="absolute -top-10 -right-10 w-40 h-40 bg-[#C0A062]/20 rounded-full blur-3xl"></div>
-                                <h3 className="text-3xl font-bold mb-6">The SJN Standard</h3>
+                                <h3 className="text-3xl font-bold mb-6">The .NET Standard</h3>
                                 <div className="space-y-6">
                                     <div className="flex items-start gap-4">
                                         <div className="p-3 bg-white/5 rounded-lg text-[#C0A062]">

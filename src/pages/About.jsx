@@ -11,7 +11,7 @@ const About = () => {
                 <div className="container mx-auto px-6">
                     <div className="max-w-4xl">
                         <span className="inline-block py-1 px-3 rounded-full bg-[#C0A062]/10 border border-[#C0A062]/30 text-[#C0A062] text-sm font-bold tracking-widest uppercase mb-6">
-                            About PT-SJN
+                            About .NET
                         </span>
                         <h1 className="text-6xl md:text-7xl font-bold leading-tight mb-8 font-serif">
                             Building the <br />
@@ -37,7 +37,7 @@ const About = () => {
                             </div>
 
                             <p className="text-lg text-gray-300 leading-relaxed">
-                                <strong className="text-white">PT. Solusi Jaringan Nirkabel (SJN)</strong> emerged from a simple belief:
+                                <strong className="text-white">.NET Solutions</strong> emerged from a simple belief:
                                 that reliable connectivity is no longer a luxury—it's the foundation of modern business.
                             </p>
 

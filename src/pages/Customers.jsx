@@ -79,7 +79,7 @@ const Customers = () => {
 
     const testimonials = [
         {
-            quote: "PT-SJN delivered a robust wireless infrastructure that scaled perfectly with our rapid growth.",
+            quote: ".NET delivered a robust wireless infrastructure that scaled perfectly with our rapid growth.",
             author: "IT Director",
             company: "Leading Tech Company",
             icon: 'ri-double-quotes-l'
@@ -114,7 +114,7 @@ const Customers = () => {
                             <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#C0A062] to-[#FDE047]">Industry Leaders</span>
                         </h1>
                         <p className="text-xl text-gray-400 leading-relaxed max-w-2xl">
-                            From Fortune 500 companies to innovative startups, over 100 organizations trust PT-SJN
+                            From Fortune 500 companies to innovative startups, over 100 organizations trust .NET
                             to power their critical wireless infrastructure.
                         </p>
                     </div>
@@ -238,7 +238,7 @@ const Customers = () => {
                         <div className="relative z-10">
                             <h2 className="text-4xl md:text-5xl font-bold mb-6 font-serif">Join Our Growing Family</h2>
                             <p className="text-xl text-gray-300 mb-10 max-w-2xl mx-auto">
-                                Ready to experience the PT-SJN difference? Let's discuss how we can support your connectivity needs.
+                                Ready to experience the .NET difference? Let's discuss how we can support your connectivity needs.
                             </p>
                             <div className="flex flex-wrap gap-6 justify-center">
                                 <Link to="/contact" className="px-8 py-4 bg-[#C0A062] text-black font-bold rounded-full hover:bg-[#D4AF37] transition-all hover:scale-105 shadow-[0_0_30px_rgba(192,160,98,0.3)]">

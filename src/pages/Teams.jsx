@@ -101,7 +101,7 @@ const Teams = () => {
                 <div className="container mx-auto px-6">
                     <div className="text-center mb-16">
                         <h2 className="text-4xl md:text-5xl font-bold mb-4 font-serif">Leadership Team</h2>
-                        <p className="text-gray-400 text-lg">Guiding PT-SJN's vision and strategic direction</p>
+                        <p className="text-gray-400 text-lg">Guiding .NET's vision and strategic direction</p>
                     </div>
 
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
@@ -220,7 +220,7 @@ const Teams = () => {
                                     View Open Positions
                                 </Link>
                                 <Link to="/about" className="px-8 py-4 bg-white/5 border border-white/10 text-white font-semibold rounded-full hover:bg-white/10 transition-all backdrop-blur-sm">
-                                    Learn About PT-SJN
+                                    Learn About .NET
                                 </Link>
                             </div>
                         </div>
